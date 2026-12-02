@@ -1,5 +1,5 @@
 # codigo fuente problema de estructura repetitiva: 1
-# programa para clasificar entre alto, medio y bajo por sesiones ID por tiempo de sesion y clics desntro de esta
+# programa para clasificar entre alto, medio y bajo por sesiones ID por tiempo de sesion y clics dentro de esta
 # Nombre: Emmanuel Llanos Narváez
 # Grupo: 640
 # Programa: Ingeniería en Inteligencia Artificial y Ciencia de Datos
