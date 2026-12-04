@@ -23,7 +23,7 @@ SEGUNDOS_BAJO = 60   #Menos de 60 segundos para clasificar como bajo
 CLICS_BAJO = 3       #Menos de 3 clics para clasificar como bajo
 
 def clasificar_compromiso(segundos_sesion, clics):
-    """Clasifica un usuario según su sesion y sus clics."""
+    """Clasifica una sesion de cliente. """
 
     # Alto: debe cumplir AMBAS condiciones a la vez
     if segundos_sesion > SEGUNDOS_ALTO and clics > CLICS_ALTO:
